@@ -1,0 +1,273 @@
+<!--
+Portfólio (single-page) pronto para web + wireframes mobile & web.
+Como usar: salve este conteúdo num arquivo chamado index.html e abra no navegador.
+O arquivo já contém CSS responsivo e exemplos de projetos; troque textos, links e imagens.
+-->
+
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portfólio — Seu Nome</title>
+  <meta name="description" content="Portfólio profissional de [Seu Nome] — desenvolvedor / designer / profissional X" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo">MB</div>
+        <div>
+          <div style="font-weight:800">Matheus Brito</div>
+          <div class="muted" style="font-size:13px">Desenvolvedor • Criador • Solucionador de problemas</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#home">Início</a>
+        <a href="#about">Sobre</a>
+        <a href="#skills">Habilidades</a>
+        <a href="#projects">Projetos</a>
+        <a href="#contact">Contato</a>
+        <button id="toggle-theme" aria-label="Alternar modo claro/escuro" class="btn">🌙</button>
+      </nav>
+    </header>
+
+    <main id="home" class="hero">
+      <div class="hero-card">
+        <h1>Olá — sou Matheus Brito, eu crio produtos digitais que resolvem problemas reais.</h1>
+        <p class="lead">Sou desenvolvedor full-stack com foco em usabilidade e performance. Meu trabalho combina design
+          claro, código limpo e entregas com impacto.</p>
+        <div class="cta">
+          <a class="btn" href="#projects">Ver Projetos</a>
+          <a class="btn ghost" href="#contact">Fale Comigo</a>
+        </div>
+
+        <div style="margin-top:18px;display:flex;gap:10px;flex-wrap:wrap">
+          <div class="tag">JavaScript</div>
+          <div class="tag">MySql</div>
+          <div class="tag">UI/UX</div>
+          <div class="tag">C#</div>
+        </div>
+
+      </div>
+
+      <aside style="display:flex;flex-direction:column;gap:12px">
+        <div class="card" style="text-align:center">
+          <div><img class="img" src="Captura de tela 2025-09-14 203248.png" alt=""></div>
+          <a class="btn" href="#contact" style="margin-top:12px">Contato</a>
+        </div>
+
+        <div class="card" style="text-align:center">
+          <div class="muted">Disponibilidade</div>
+          <div style="font-weight:700;margin-top:8px"><a href="">Freelance • Contrato • Consultoria</a></div>
+        </div>
+      </aside>
+    </main>
+
+    <section id="about">
+      <div class="section-title">
+        <h3>Sobre mim</h3>
+      </div>
+      <div class="about card">
+        <div class="avatar">MB</div>
+        <div>
+          <p style="margin:0 0 8px"><strong>Quem sou profissionalmente</strong></p>
+          <p class="muted">Sou Matheus Brito, profissional com 2 anos de experiência em desenvolvimento web e design de
+            interfaces. Trabalho integrando produto, design e engenharia para entregar soluções que geram resultados
+            mensuráveis.</p>
+          <p class="muted" style="margin-top:8px">Principais diferenciais: comunicação clara, foco em entrega com
+            qualidade, experiência em contextos ágeis e apetência por resolver problemas difíceis.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="section-title">
+        <h3>Habilidades</h3>
+      </div>
+      <div class="card">
+        <div style="display:flex;gap:18px;flex-wrap:wrap">
+          <div style="flex:1;min-width:260px">
+            <h4>Hard Skills</h4>
+            <div class="skills-grid">
+              <div class="skill">
+                <h4>JavaScript / TypeScript</h4>
+                <div class="progress" aria-hidden><span
+                    style="width:88%;background:linear-gradient(90deg,var(--accent),#3b82f6);"></span></div>
+              </div>
+              <div class="skill">
+                <h4>React / Next.js</h4>
+                <div class="progress"><span
+                    style="width:82%;background:linear-gradient(90deg,#06b6d4,var(--accent));"></span></div>
+              </div>
+              <div class="skill">
+                <h4>Node.js / APIs</h4>
+                <div class="progress"><span
+                    style="width:74%;background:linear-gradient(90deg,#f97316,var(--accent));"></span></div>
+              </div>
+              <div class="skill">
+                <h4>UX & Prototipagem</h4>
+                <div class="progress"><span
+                    style="width:78%;background:linear-gradient(90deg,#ef4444,var(--accent));"></span></div>
+              </div>
+            </div>
+          </div>
+
+          <div style="flex:1;min-width:260px">
+            <h4>Soft Skills</h4>
+            <div class="skills-grid">
+              <div class="skill">
+                <h4>Comunicação</h4>
+                <div class="progress"><span
+                    style="width:92%;background:linear-gradient(90deg,#84cc16,var(--accent));"></span></div>
+              </div>
+              <div class="skill">
+                <h4>Resolução de problemas</h4>
+                <div class="progress"><span
+                    style="width:88%;background:linear-gradient(90deg,#60a5fa,var(--accent));"></span></div>
+              </div>
+              <div class="skill">
+                <h4>Trabalho em equipe</h4>
+                <div class="progress"><span
+                    style="width:86%;background:linear-gradient(90deg,#7dd3fc,var(--accent));"></span></div>
+              </div>
+              <div class="skill">
+                <h4>Gestão de tempo</h4>
+                <div class="progress"><span
+                    style="width:80%;background:linear-gradient(90deg,#f59e0b,var(--accent));"></span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="section-title">
+        <h3>Projetos</h3>
+      </div>
+      <div class="card">
+        <div class="projects">
+          <div class="proj">
+            <h4>Projeto A — Réplica do "jogo Who is Impostor?"</h4>
+            <p>Uma réplica responsiva com animações interativas e integração com APIs externas.
+              Tecnologias: Html, JavaScript.</p>
+            <p style="margin-top:8px"><a href="#" class="muted"></a></p>
+          </div>
+          <div class="proj">
+            <h4>Projeto B — E-commerce</h4>
+            <p>Plataforma de e-commerce com carrinho, checkout e painel de administração. Foco em performance e
+              acessibilidade.</p>
+            <p style="margin-top:8px"><a href="#" class="muted"></a></p>
+          </div>
+          <div class="proj">
+            <h4>Projeto C — Calculadora </h4>
+            <p>Calculadora virtual feita em C# </p>
+            <p style="margin-top:8px"><a href="#" class="muted"></a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="wireframes">
+      <div class="section-title">
+        <h3>Mockups / Wireframes</h3>
+      </div>
+      <div class="card wireframes">
+        <div class="wireframe">
+          <strong>Web (1200px)</strong>
+          <svg width="100%" height="200" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid meet"
+            xmlns="http://www.w3.org/2000/svg">
+            <rect x="0" y="0" width="1200" height="600" rx="12" fill="#071025" stroke="#123" />
+            <rect x="20" y="20" width="220" height="60" rx="8" fill="#0b1220" />
+            <rect x="260" y="20" width="880" height="60" rx="8" fill="#082" opacity="0.02" />
+            <rect x="20" y="100" width="760" height="220" rx="12" fill="#0b1220" />
+            <rect x="800" y="100" width="360" height="220" rx="12" fill="#0b1220" />
+            <rect x="20" y="340" width="360" height="180" rx="10" fill="#0b1220" />
+            <rect x="400" y="340" width="360" height="180" rx="10" fill="#0b1220" />
+            <rect x="780" y="340" width="380" height="180" rx="10" fill="#0b1220" />
+            <text x="40" y="60" fill="#7c9" font-size="18">Hero</text>
+            <text x="40" y="140" fill="#7c9" font-size="16">Sobre</text>
+            <text x="820" y="140" fill="#7c9" font-size="16">CTA / Info</text>
+            <text x="40" y="380" fill="#7c9" font-size="16">Projetos (cards)</text>
+          </svg>
+        </div>
+
+        <div class="wireframe">
+          <strong>Mobile (375px)</strong>
+          <svg width="100%" height="400" viewBox="0 0 375 812" preserveAspectRatio="xMidYMid meet"
+            xmlns="http://www.w3.org/2000/svg">
+            <rect x="0" y="0" width="375" height="812" rx="28" fill="#071025" stroke="#123" />
+            <rect x="18" y="24" width="339" height="120" rx="12" fill="#0b1220" />
+            <rect x="18" y="154" width="339" height="90" rx="12" fill="#0b1220" />
+            <rect x="18" y="260" width="339" height="160" rx="12" fill="#0b1220" />
+            <rect x="18" y="436" width="339" height="120" rx="12" fill="#0b1220" />
+            <text x="28" y="64" fill="#7c9" font-size="14">Hero / Título</text>
+            <text x="28" y="194" fill="#7c9" font-size="12">Sobre</text>
+            <text x="28" y="306" fill="#7c9" font-size="12">Habilidades (coluna)</text>
+            <text x="28" y="468" fill="#7c9" font-size="12">Projetos (cards empilhados)</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="section-title">
+        <h3>Contato</h3>
+      </div>
+      <div class="card contact-grid">
+        <div>
+          <p class="muted">Quer trabalhar comigo ou conversar sobre um projeto? Mande uma mensagem — respondo em até 48
+            horas.</p>
+          <div style="margin-top:12px">
+            <div class="muted"><strong>E-mail</strong></div>
+            <div>matvaz2001@gmail.com</div>
+            <div class="muted" style="margin-top:8px"><strong>Telefone</strong></div>
+            <div>+55 (37) 99289-9676</div>
+            <div class="muted" style="margin-top:8px"><strong>Local</strong></div>
+            <div>Minas Gerais, Brasil</div>
+            <div style="margin-top:12px"><a class="btn" href="https://github.com/MatheusBritoCTMG" target="_blank">Abrir
+                GitHub</a></div>
+          </div>
+        </div>
+
+        <form class="form" onsubmit="event.preventDefault();alert('Obrigado! ')">
+          <input type="text" placeholder="Seu nome" required />
+          <input type="email" placeholder="Seu e-mail" required />
+          <textarea placeholder="Mensagem" required></textarea>
+          <button class="btn" type="submit">Enviar mensagem</button>
+        </form>
+      </div>
+    </section>
+
+    <footer>
+      <div>
+        <strong>Matheus Brito</strong>
+        <div class="muted">Desenvolvedor • Designer • Soluções digitais</div>
+      </div>
+      <div class="muted">matvaz2001@gmail.com • +55 (37) 99289-9676 • <a href="https://github.com/MatheusBritoCTMG"
+          target="_blank">GitHub</a></div>
+    </footer>
+  </div>
+  <script>
+    const btn = document.getElementById('toggle-theme');
+    let modoClaro = false;
+
+    btn.addEventListener('click', () => {
+      modoClaro = !modoClaro;
+      if (modoClaro) {
+        document.body.style.background = '#ffffff';
+        document.body.style.color = '#000000';
+        btn.textContent = '☀️';
+      } else {
+        document.body.style.background = 'linear-gradient(180deg,#0f1724,#071025)';
+        document.body.style.color = '#e6eef8';
+        btn.textContent = '🌙';
+      }
+    });
+  </script>
+</body>
+
+</html>
